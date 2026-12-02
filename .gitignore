@@ -1,0 +1,18 @@
+
+---
+
+### Archivo 2: `.gitignore`
+
+```text
+# Credenciales y variables de entorno
+.Renviron
+.Rvars
+
+# Archivos temporales y estado de sesión de RStudio
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Archivos HTML generados localmente
+*.html
