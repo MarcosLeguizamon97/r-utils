@@ -1,9 +1,3 @@
-
----
-
-### Archivo 2: `.gitignore`
-
-```text
 # Credenciales y variables de entorno
 .Renviron
 .Rvars
